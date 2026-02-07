@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regexkit-cli"
+version = "0.1.0"
+description = "Regex testing, matching, extraction, and replacement CLI"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [{ name = "Marcus", email = "marcus.builds.things@gmail.com" }]
+keywords = ["regex", "cli", "text", "pattern", "match", "extract"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
+dependencies = ["click>=8.0"]
+
+[project.scripts]
+regexkit = "regexkit.cli:cli"
+
+[project.urls]
+Homepage = "https://github.com/marcusbuildsthings-droid/regexkit"
+Issues = "https://github.com/marcusbuildsthings-droid/regexkit/issues"
